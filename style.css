@@ -1,0 +1,62 @@
+/* Наши базовые стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #dad8d8;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin-left: 250px;
+    padding: 0 200px;
+}
+
+.header {
+    background-color: #333;
+    color: white;
+    padding: 15px 0;
+}
+.logo {
+    display: block;
+    width: 100px;
+    height: 100px;
+    position: relative;
+    left: -200px;
+    border-radius: 100px;
+
+}
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: white;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.features-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.feature-card {
+    padding-top: 30px;
+    padding-left: 30px;
+    flex: 1;
+    min-width: 230px;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: aliceblue;
+}
