@@ -46,17 +46,49 @@ body {
     justify-content: space-between;
     align-items: center;
 }
+.main {
+    margin: 20px;
+    text-align: center;
+}
+.main h1 {
+    font-size: 30px;
+}
+.main p {
+    font-size: 20px;
+}
+.features h2 {
+    text-align: center;
+    font-size: 30px;
+}
 .features-container {
     display: flex;
     gap: 30px;
     flex-wrap: wrap;
+    margin: 30px;
+    margin-bottom: 0px;
 }
 .feature-card {
-    padding-top: 30px;
-    padding-left: 30px;
+    padding: 30px;
     flex: 1;
     min-width: 230px;
     box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
     background-color: aliceblue;
+}
+.knopka {
+    width: 200px;
+    height: 80px;
+    background-color: rgb(14, 14, 14);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    
+}
+.knopka a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+    top: 20px;
 }
